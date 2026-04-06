@@ -72,10 +72,10 @@ export function CartPageClient() {
   };
 
   return (
-    <div className="py-16">
+    <div className="bg-black py-16">
       <Container>
-        <h1 className="text-4xl font-semibold text-zinc-900 dark:text-white">Inquiry Cart</h1>
-        <p className="mt-2 text-zinc-600 dark:text-zinc-200">Review your selected rooms and menu items before sending your WhatsApp inquiry.</p>
+        <h1 className="text-4xl font-semibold text-white">Inquiry Cart</h1>
+        <p className="mt-2 text-zinc-200">Review your selected rooms and menu items before sending your WhatsApp inquiry.</p>
 
         {cartItems.length > 0 ? (
           <div className="mt-10 grid gap-8 lg:grid-cols-[2fr_1fr]">

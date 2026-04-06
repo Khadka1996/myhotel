@@ -22,13 +22,13 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="py-16">
+    <div className="bg-black py-16">
       <Container>
         <section className="grid gap-10 lg:grid-cols-2 lg:items-center">
           <div>
             <p className="text-sm uppercase tracking-[0.18em] text-zinc-500 dark:text-zinc-300">Our Story</p>
-            <h1 className="mt-2 text-4xl font-semibold text-zinc-900 dark:text-white">A refined sanctuary in Kathmandu</h1>
-            <p className="mt-5 text-zinc-700 dark:text-zinc-200">
+            <h1 className="mt-2 text-4xl font-semibold text-white">A refined sanctuary in Kathmandu</h1>
+            <p className="mt-5 text-zinc-200">
               Himalaya Haven was created to celebrate Nepal&apos;s warmth, culture, and culinary heritage through contemporary luxury. What started as a family vision has become a destination where travelers and locals gather for exceptional stays and meaningful dining experiences.
             </p>
           </div>
@@ -67,7 +67,7 @@ export default function AboutPage() {
         </section>
 
         <section className="mt-16">
-          <h2 className="text-3xl font-semibold text-zinc-900 dark:text-white">Our Team</h2>
+          <h2 className="text-3xl font-semibold text-white">Our Team</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
             {teamMembers.map((member) => (
               <Card key={member.id} className="overflow-hidden">
@@ -85,7 +85,7 @@ export default function AboutPage() {
         </section>
 
         <section className="mt-16">
-          <h2 className="text-3xl font-semibold text-zinc-900">Why Choose Us</h2>
+          <h2 className="text-3xl font-semibold text-white">Why Choose Us</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             {whyChooseUs.map((item) => (
               <Card key={item.title}>

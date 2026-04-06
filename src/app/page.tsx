@@ -62,10 +62,10 @@ export default function Home() {
         <Container>
           <div className="mb-8 flex items-end justify-between">
             <div>
-              <p className="text-sm uppercase tracking-[0.18em] text-zinc-500 dark:text-zinc-300">Featured Stays</p>
-              <h2 className="mt-2 text-3xl font-semibold text-zinc-900 dark:text-white">Signature Rooms</h2>
+              <p className="text-sm uppercase tracking-[0.18em] text-black">Featured Stays</p>
+              <h2 className="mt-2 text-3xl font-semibold text-black">Signature Rooms</h2>
             </div>
-            <Link href="/menu?tab=rooms" className="inline-flex items-center text-sm font-medium text-zinc-700 hover:text-zinc-900 dark:text-zinc-200 dark:hover:text-white">
+            <Link href="/menu?tab=rooms" className="inline-flex items-center text-sm font-medium text-black hover:text-zinc-800">
               View All Rooms <ArrowRight className="ml-1 h-4 w-4" />
             </Link>
           </div>

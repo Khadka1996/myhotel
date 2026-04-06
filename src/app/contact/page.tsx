@@ -26,10 +26,10 @@ export default function ContactPage() {
   const diningLink = getWhatsAppLink("Namaste Himalaya Haven, I would like to inquire about restaurant reservations.");
 
   return (
-    <div className="py-16">
+    <div className="bg-black py-16">
       <Container>
-        <h1 className="text-4xl font-semibold text-zinc-900 dark:text-white">Contact</h1>
-        <p className="mt-2 text-zinc-600 dark:text-zinc-200">We are here to help with room bookings, dining reservations, and special events.</p>
+        <h1 className="text-4xl font-semibold text-white">Contact</h1>
+        <p className="mt-2 text-zinc-200">We are here to help with room bookings, dining reservations, and special events.</p>
 
         <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_1.2fr]">
           <div className="space-y-4">
@@ -72,7 +72,7 @@ export default function ContactPage() {
                 href={diningLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={cn(buttonVariants({ variant: "outline" }), "text-zinc-900")}
+                className={cn(buttonVariants({ variant: "outline" }), "border-zinc-700 bg-zinc-900 text-white hover:bg-zinc-800")}
               >
                 <MessageCircle className="mr-2 h-4 w-4" />
                 WhatsApp Dining

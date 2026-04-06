@@ -38,11 +38,11 @@ export function MenuPageClient({ initialTab = "all" }: MenuPageClientProps) {
   }, [tab, query, tag]);
 
   return (
-    <div className="py-16">
+    <div className="bg-black py-16">
       <Container>
         <div className="mb-8">
-          <h1 className="text-4xl font-semibold text-zinc-900 dark:text-white">Menu & Stays</h1>
-          <p className="mt-2 text-zinc-600 dark:text-zinc-200">Browse rooms, Nepali specialties, and continental signatures.</p>
+          <h1 className="text-4xl font-semibold text-white">Menu & Stays</h1>
+          <p className="mt-2 text-zinc-200">Browse rooms, Nepali specialties, and continental signatures.</p>
         </div>
 
         <div className="mb-6 grid gap-3 md:grid-cols-[1fr_220px]">
